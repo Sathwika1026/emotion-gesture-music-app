@@ -1,0 +1,25 @@
+{
+  "name": "emotion-gesture-music-app",
+  "version": "1.0.0",
+  "description": "Mobile-first music recommendation app based on facial expressions and hand gestures",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "echo 'Backend ready'",
+    "start": "cd backend && npm start",
+    "install:all": "cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": [
+    "music",
+    "emotion",
+    "gesture",
+    "recommendation",
+    "facial-expression",
+    "hand-gesture",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
